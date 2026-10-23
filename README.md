@@ -60,7 +60,7 @@
 
   :octocat: **GitHub:** [chean0830/festival-project](https://github.com/chean0830/festival-project)
   
-  🌐 **배포 주소:** [FESTLOG 바로가기](https://festlog.duckdns.org) (준비중)
+  🌐 **배포 주소:** [FESTLOG 바로가기](https://festlog.duckdns.org)
   
   🎬 시연 영상: [YouTube에서 보기](https://youtu.be/ehantzYyvIQ)
 
