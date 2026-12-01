@@ -84,14 +84,15 @@
   
   `Java` `Spring Boot` `JPA` `MySQL` `React` `TypeScript`
 
-- 🎮 **설치 없이 즐기는 실시간 게임 플랫폼 겜허브**  
-  오목, 그림맞추기, 십자격돌을 제공하는 실시간 멀티플레이 보드게임 서비스
+- 📄 **LLM 기반 문서 요약·정보 추출 도구 PDF 요약기**  
+  PDF를 Gemini·Claude로 요약하고 날짜·금액·사람/기관 정보를 출처 쪽수와 함께 추출해 Markdown·JSON·CSV로 저장하는 도구 (CLI·웹 화면)
 
-  :octocat: **GitHub:** [stone-iron/game-hub](https://github.com/stone-iron/game-hub)
-  
-  🎬 시연 영상: [YouTube에서 보기](https://youtu.be/Z6it64K7N6Q)
-  
-  `Java` `Spring Boot` `CSS3`
+  :octocat: **GitHub:** [stone-iron/pdfsummary](https://github.com/stone-iron/pdfsummary)
+
+  **주요 내용:** JSON 스키마 + Pydantic 응답 검증, 긴 문서 분할 요약(map-reduce), 429·503 재시도와 요청 제한 시간, pytest 테스트 36개  
+  **개발 기간:** 2026.11 ~ 진행 중
+
+  `Python` `Gemini API` `Claude API` `Pydantic` `pypdf` `Streamlit` `pytest`
 
 
 ## 📚 Currently Learning
